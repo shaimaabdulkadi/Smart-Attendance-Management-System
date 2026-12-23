@@ -1,7 +1,7 @@
 # Smart Attendance Management System
 
 <p align="center">
-  <img src="assets/smart-attendance-showcase.jpg" alt="Illustrative Smart Attendance Management System showcase" width="100%" />
+  <img src="preview.jpg" alt="Illustrative Smart Attendance Management System showcase" width="100%" />
 </p>
 
 <p align="center"><em>Illustrative concept preview — the interface panels are generated mockups, not screenshots captured from the running application.</em></p>
