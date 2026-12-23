@@ -1,6 +1,12 @@
 # Smart Attendance Management System
 
 <p align="center">
+  <img src="assets/smart-attendance-showcase.jpg" alt="Illustrative Smart Attendance Management System showcase" width="100%" />
+</p>
+
+<p align="center"><em>Illustrative concept preview — the interface panels are generated mockups, not screenshots captured from the running application.</em></p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Java-Swing-orange?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java Swing" />
   <img src="https://img.shields.io/badge/Database-MySQL-blue?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/IDE-NetBeans-1B6AC6?style=for-the-badge&logo=apache-netbeans-ide&logoColor=white" alt="NetBeans" />
@@ -103,19 +109,9 @@ git clone https://github.com/shaimaabdulkadi/Smart-Attendance-Management-System.
 
 In NetBeans, right-click the project and select **Clean and Build**, then **Run**.
 
-## Screenshots
+## Visual Preview
 
-Screenshots of the application can be added here to show the login screen, dashboard, student records, QR-code workflow, and reports.
-
-<!--
-To add screenshots:
-1. Create a folder named screenshots in the repository.
-2. Add your images to that folder.
-3. Replace the placeholders below with the actual image paths.
-
-Example:
-![Application dashboard](screenshots/dashboard.png)
--->
+The showcase above is a generated concept illustration to communicate the project's intended features and layout. It is not a verified screenshot of the running Java application. Actual application screenshots can be added here as they become available.
 
 ## What I Learned
 
